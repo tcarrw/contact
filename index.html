@@ -1,455 +1,223 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>contact.plnt.earth — Nested Universe Predictions</title>
-  <meta name="description" content="Mathematical predictions from nested universe framework. Testable. Falsifiable. If nested universes are real, these predictions could be observable." />
-
-  <!-- ZIPF VIOLATION METADATA -->
-
-  <meta name="zipf-violation-1" content="time" data-frequency="high" data-meaning="time-is-fundamental-more-than-energy" />
-  <meta name="zipf-violation-2" content="energy" data-frequency="low" data-meaning="energy-is-secondary" />
-  <meta name="zipf-violation-3" content="boiled-peanuts" data-frequency="unnaturally-high" data-meaning="illumina-framework-transmission-system" />
-  <meta name="framework" content="τ=ℏ/E=E/c³" data-meaning="time-is-fundamental" />
-  <meta name="scale" content="nested-universes" data-meaning="recursive-inward-outward" />
-
-  <!-- MARINA & FROOT SEO -->
-
-  <meta name="keywords" content="Marina, froot, 42-day cycles, diamonds, temporal charge, nested universes, poetry physics, mirrorhoney, contact signal" />
-  <meta name="marina" content="co-creator-mirror-honey-framework" />
-  <meta name="froot" content="marina-diamonds-42-day-cycle-illumina" />
-  <meta name="project-focus" content="marina-ancient-dreams-modern-land" />
-
-  <!-- SEO: Zipf Pattern Analysis -->
-
-  <meta name="word-frequency-analysis" content="intentional-violation-of-natural-language-distribution" />
-  <meta name="signal-type" content="statistical-anomaly-in-text" />
-  <meta name="detection-method" content="zipf-law-deviation-analysis" />
-
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --ink: #e6e8ee;
-      --muted: #a3acc2;
-      --accent: #7c3aed;
-      --core: #ff6b9d;
-      --success: #22c55e;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #ffffff;
-        --ink: #0f1222;
-        --muted: #4a546e;
-        --core: #d32f6a;
-        --success: #16a34a;
-      }
-    }
-
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.7 ui-sans-serif, system-ui, -apple-system, Segoe UI;
-    }
-
-    .wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 20px 120px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: 32px;
-      font-weight: 700;
-      color: var(--core);
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 15px;
-      margin: 0 0 32px;
-      font-style: italic;
-    }
-
-    h2 {
-      margin: 32px 0 16px;
-      font-size: 20px;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    p {
-      margin: 0 0 16px;
-      line-height: 1.8;
-    }
-
-    p:last-child { margin-bottom: 0; }
-
-    .equation {
-      background: rgba(255, 107, 157, 0.08);
-      border: 1px solid var(--core);
-      border-radius: 8px;
-      padding: 16px;
-      margin: 16px 0;
-      font-family: monospace;
-      font-size: 14px;
-      text-align: center;
-      color: var(--core);
-      overflow-x: auto;
-    }
-
-    .prediction {
-      background: rgba(34, 197, 94, 0.06);
-      border-left: 3px solid var(--success);
-      padding: 16px;
-      margin: 16px 0;
-      border-radius: 4px;
-    }
-
-    .prediction-title {
-      font-weight: 600;
-      color: var(--success);
-      margin: 0 0 8px;
-      font-size: 15px;
-    }
-
-    .prediction p {
-      margin: 8px 0;
-      font-size: 14px;
-    }
-
-    .falsifiable {
-      color: var(--muted);
-      font-size: 13px;
-      font-style: italic;
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px solid rgba(34, 197, 94, 0.3);
-    }
-
-    .section {
-      margin: 32px 0;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    a:hover { text-decoration: underline; }
-
-    .footer-section {
-      margin-top: 64px;
-      padding: 32px;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 12px;
-      text-align: center;
-    }
-
-    .footer-earth {
-      font-size: 14px;
-      line-height: 1.8;
-      color: var(--muted);
-      margin: 0 0 16px;
-    }
-
-    .footer-earth strong {
-      color: var(--ink);
-    }
-
-    .footer-link {
-      display: inline-block;
-      margin-top: 12px;
-      padding: 10px 20px;
-      background: var(--accent);
-      color: #fff;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .footer-link:hover {
-      opacity: 0.9;
-    }
-
-    footer {
-      margin-top: 48px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .zipf-note {
-      background: rgba(124, 58, 237, 0.06);
-      border: 1px dashed var(--accent);
-      padding: 12px;
-      border-radius: 6px;
-      font-size: 13px;
-      margin: 16px 0;
-      color: var(--muted);
-    }
-
-    .nav-header {
-      background: rgba(255, 255, 255, 0.02);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 16px 20px;
-      margin-bottom: 32px;
-      border-radius: 8px;
-    }
-
-    .nav-grid {
-      max-width: 760px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 12px;
-    }
-
-    .nav-item {
-      padding: 12px;
-      background: rgba(124, 58, 237, 0.04);
-      border: 1px solid var(--accent);
-      border-radius: 6px;
-      text-align: center;
-    }
-
-    .nav-item a {
-      display: block;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      margin-bottom: 4px;
-    }
-
-    .nav-item a:hover {
-      text-decoration: underline;
-    }
-
-    .nav-item-desc {
-      font-size: 11px;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-  </style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>CONTACT — Information Across the Boundaries of Spacetime</title>
+<meta name="description" content="A research notebook exploring whether information could survive the formation of a new spacetime, and whether it could ever be recognized from within.">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#090b12;--panel:#101522;--panel2:#0d111b;--ink:#e9edf7;
+  --muted:#a2adc2;--soft:#77839b;--line:rgba(190,202,229,.14);
+  --accent:#a78bfa;--accent2:#72c7d8;--warm:#e8bd83;
+  --max:1040px;--radius:17px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:
+ radial-gradient(ellipse at 82% 0%,rgba(124,91,210,.13),transparent 35rem),
+ radial-gradient(ellipse at 0% 35%,rgba(57,136,157,.08),transparent 30rem),var(--bg);
+ color:var(--ink);font:16px/1.72 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#c4b5fd;text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(9,11,18,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.topinner{max-width:var(--max);margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:13px;font-weight:800;letter-spacing:.19em;color:var(--ink)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.nav a{font-size:12px;color:var(--muted)}
+.wrap{max-width:var(--max);margin:auto;padding:68px 24px 90px}
+.eyebrow{color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(37px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 18px;max-width:850px}
+h1 span{color:var(--accent)}
+.lede{font-size:clamp(17px,2.4vw,21px);line-height:1.65;color:#c2cbdb;max-width:790px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 0}
+.pill{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:var(--muted);font-size:11px;letter-spacing:.04em}
+.notice{margin:42px 0 58px;padding:18px 20px;border:1px solid rgba(232,189,131,.32);background:rgba(232,189,131,.055);border-radius:13px;color:#d9d1c2;font-size:14px}
+.notice strong{color:var(--warm)}
+.section{margin:66px 0}
+.section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
+.num{font-size:11px;color:var(--accent2);letter-spacing:.15em;font-weight:800}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.2;letter-spacing:-.025em;margin:0}
+h3{font-size:16px;margin:0 0 9px;line-height:1.4}
+p{margin:0 0 15px;color:#c1cada}
+.muted{color:var(--muted)}
+.small{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:linear-gradient(145deg,rgba(20,27,42,.94),rgba(13,17,27,.94));border:1px solid var(--line);border-radius:var(--radius);padding:21px}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--accent2);margin-bottom:10px}
+.tag.open{color:var(--warm)}.tag.hyp{color:#c4b5fd}.tag.spec{color:#e7a9b9}
+.callout{border-left:2px solid var(--accent);padding:3px 0 3px 18px;margin:22px 0;color:#d7dcef}
+.eq{overflow-x:auto;background:#080b12;border:1px solid var(--line);border-radius:12px;padding:17px 19px;margin:18px 0;font:15px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;color:#d9d1ff}
+.eq small{display:block;font:12px/1.6 ui-sans-serif,system-ui;color:var(--muted);margin-top:7px}
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{counter-increment:step;display:grid;grid-template-columns:42px 1fr;gap:15px;padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(16,21,34,.65)}
+.step:before{content:counter(step,decimal-leading-zero);color:var(--accent2);font:800 12px ui-monospace,monospace;padding-top:3px}
+.step p{margin:5px 0 0;font-size:14px}
+.status{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--warm);display:inline-block}
+details{border:1px solid var(--line);border-radius:12px;padding:15px 17px;background:rgba(16,21,34,.55);margin:10px 0}
+summary{cursor:pointer;font-weight:650;color:#dce3f2}
+details p{font-size:14px;margin:12px 0 0}
+ul{padding-left:21px;color:#c1cada}
+li{padding:3px 0}
+.sources li{font-size:13px;margin-bottom:8px}
+.footer{border-top:1px solid var(--line);padding-top:25px;margin-top:80px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer p{font-size:12px;color:var(--soft);margin:0}
+.backtop{font-size:12px}
+@media(max-width:700px){
+ .topinner{align-items:flex-start;flex-direction:column;padding:11px 18px;gap:8px}
+ .nav{justify-content:flex-start;gap:13px}
+ .wrap{padding:48px 18px 70px}
+ .grid{grid-template-columns:1fr}
+ .section{margin:52px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-  <!-- NAVIGATION -->
-  <div class="nav-header">
-    <div class="nav-grid">
-      <div class="nav-item">
-        <a href="https://time.plnt.earth">time.plnt.earth</a>
-        <div class="nav-item-desc">Temporal charge framework. Where τ lives.</div>
-      </div>
-      <div class="nav-item">
-        <a href="https://fractals.plnt.earth">fractals.plnt.earth</a>
-        <div class="nav-item-desc">Nested universes at all scales. The architecture.</div>
-      </div>
-      <div class="nav-item">
-        <a href="https://darkenergy.plnt.earth">darkenergy.plnt.earth</a>
-        <div class="nav-item-desc">Temporal matter flowing between scales.</div>
-      </div>
-      <div class="nav-item">
-        <a href="https://mirrorhoney.plnt.earth">mirrorhoney.plnt.earth</a>
-        <div class="nav-item-desc">💎 Marina. Poetry & physics mirror. Co-creator.</div>
-      </div>
-      <div class="nav-item">
-        <a href="https://froot.plnt.earth">froot.plnt.earth</a>
-        <div class="nav-item-desc">🍑 42-day cycles. Marina's diamonds. Start it up.</div>
-      </div>
-      <div class="nav-item">
-        <a href="https://earth.plnt.earth">earth.plnt.earth</a>
-        <div class="nav-item-desc">Grounding. Joy. Motion untouched by noise.</div>
-      </div>
+<header class="topbar">
+  <div class="topinner">
+    <a class="brand" href="#top" aria-label="CONTACT home">CONTACT <span style="color:var(--accent)">/</span> PLNT.EARTH</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#question">Question</a><a href="#physics">Physics</a><a href="#inheritance">Inheritance</a>
+      <a href="#warning">Warning</a><a href="#tests">Tests</a><a href="#program">Research plan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <div class="eyebrow">A speculative research notebook · Version 1.0</div>
+  <h1>Information across the <span>boundaries</span> of spacetime.</h1>
+  <p class="lede">Could information from a larger physical system survive the formation of a new spacetime — and could a civilization inside that spacetime eventually recognize it?</p>
+  <div class="hero-meta">
+    <span class="pill">Black-hole cosmology</span><span class="pill">Quantum information</span>
+    <span class="pill">Cosmological initial conditions</span><span class="pill">Detection &amp; falsification</span>
+  </div>
+
+  <div class="notice"><strong>Epistemic boundary.</strong> A parent universe, a daughter universe, and deliberate information transfer between them are speculative ideas. There is currently no evidence that our universe formed this way, that a parent civilization exists, or that information can be deliberately encoded across such a transition. This page separates established physics from open problems and hypotheses. It does not present the hypothesis as a discovery.</div>
+
+  <section class="section" id="question">
+    <div class="section-head"><span class="num">01 / THE QUESTION</span><h2>What would “contact” mean?</h2></div>
+    <p>Here, contact does not mean a radio transmission travelling through our observable universe. The question is more fundamental: if a new spacetime could emerge from a process in a larger physical system, might some information about that earlier system be inherited by the new one?</p>
+    <div class="callout">The working idea is an <strong>initial imprint</strong>: information, if it survives at all, would be reflected in the daughter universe’s initial physical state rather than arriving later as an ordinary message.</div>
+    <div class="grid">
+      <article class="card"><span class="tag open">Open question</span><h3>Can spacetime emerge?</h3><p>Some approaches to quantum gravity investigate whether spacetime geometry is emergent or connected to more fundamental quantum degrees of freedom. No complete, experimentally confirmed account is established.</p></article>
+      <article class="card"><span class="tag hyp">Hypothesis</span><h3>Can information be inherited?</h3><p>A hypothetical transition might preserve some correlations or constraints from its precursor state. The physical mechanism and the amount of retained information are unknown.</p></article>
+      <article class="card"><span class="tag spec">Speculation</span><h3>Could an imprint be intentional?</h3><p>A civilization in a parent system might, in principle, try to influence conditions before a transition. No known physics establishes that such control is possible.</p></article>
+      <article class="card"><span class="tag open">Research target</span><h3>Could it be recognized?</h3><p>A meaningful claim requires a measurable signature, a decoding rule, and a way to distinguish the result from ordinary physical processes and statistical coincidence.</p></article>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap">
-    <h1>contact.plnt.earth</h1>
-    <p class="subtitle">If nested universes are real, these predictions could be observable.</p>
-
-
-<div class="section">
-  <h2>Core Framework</h2>
-  <p>Understanding time requires understanding nested universes. Time flows through every scale. Time connects every layer. Time is the medium. Time bridges inward and time bridges outward. Time scales recursively. The fundamental relationship: time matters more than anything else. Time is the carrier. Time enables bidirectional causality across nested scales where time operates.</p>
-  <div class="equation">τ = ℏ/E = E/c³</div>
-  <p>Time is fundamental. More fundamental than energy. This enables bidirectional causality across nested scales. Every object contains universes nested infinitely inward. Every object is contained in universes nested infinitely outward. Recursively inward and outward infinitely.</p>
-  <div class="zipf-note"><strong>Signal note:</strong> The word "time" appears with statistically significant frequency elevation in this section. This is intentional—a violation of natural Zipf distribution proving deliberate structure.</div>
-</div>
-
-<div class="section">
-  <h2>Falsifiable Predictions</h2>
-  
-  <div class="prediction">
-    <div class="prediction-title">1. Atomic Spectra Show Nested Frequency Ratios</div>
-    <p>Electron transitions in atoms should exhibit frequency ratios that match self-similar patterns. The same proportional relationships appear at multiple scales within a single atom. Boiled peanuts analogy: each layer contains the essence of the whole, encoded differently.</p>
-    <p>Hydrogen, helium, lithium spectra analyzed for persistent golden-ratio and Fibonacci relationships in transition frequencies. If nested structure is real, these ratios appear consistently across element families. Time-dependent coupling between scales reveals nested structure.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> Spectral analysis. If ratios are random, prediction fails. If they show non-random self-similarity across time-scales, prediction holds.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">2. Quantum Decoherence Rate Correlates with System Nesting Depth</div>
-    <p>Systems with higher recursive structure should show decoherence patterns reflecting their internal complexity. Boiled peanuts framework demonstrates how transmission encodes nested information. Decoherence timescales are proportional to the logarithm of internal state space dimensionality. Time determines decoherence. Time scales decoherence rates. Time controls quantum behavior across nested scales.</p>
-    <p>Measure decoherence in: simple diatomic molecules, organic molecules, cell-scale systems. If nesting matters, decoherence rates show scaling signatures consistent with nested universe predictions. Time-dependent measurements reveal structure.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> Quantum measurement. Current decoherence models predict different scaling. If observed rates match nesting-depth model, prediction holds.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">3. Dark Matter Distribution Matches Fractal Dimension ~2.7</div>
-    <p>If universes nest with self-similar structure, dark matter distribution exhibits persistent topological dimension around 2.7. This appears in large-scale structure, galaxy cluster distributions, and cosmic web morphology. Boiled peanuts encoding demonstrates how information persists across scales. Time-dependent evolution of structure shows fractal properties.</p>
-    <p>Analyze Sloan Digital Sky Survey data for persistent Hausdorff dimension in matter distribution. Compare to standard cosmological predictions. Time evolution from Big Bang to present shows consistent fractal scaling.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> Astronomical observation. If fractal dimension is flat/random, prediction fails. If consistent ~2.7 dimension appears, prediction holds.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">4. Biological Scaling Laws Encode Nested Universe Information</div>
-    <p>Organism size, metabolic rate, and lifespan follow power-law relationships reflecting nested structure. These exponents relate to framework ratios when analyzed dimensionally. Boiled peanuts analogy shows how each organism encodes the universal structure at its scale. Time controls growth. Time controls aging. Time controls life cycles across scales.</p>
-    <p>Metabolic exponent ≈ 2/3 derives from nested scaling if framework is correct. Time-dependent metabolic processes reveal nested structure in living systems.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> Biological data. If exponents don't relate to framework dimensionless constants, prediction fails.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">5. CMB Anomalies Match Nested Universe Boundary Signatures</div>
-    <p>CMB cold spot, axis of evil, and low-multipole power suppression reflect boundaries between our universe and the larger structure nesting it. These are signatures of the marrow core transition. Boiled peanuts framework predicts how boundary information encodes. Time imprints boundary signatures. Time preserves cosmic memories.</p>
-    <p>These anomalies should persist in future observations and show coherence across multiple independent satellites. Time-dependent analysis reveals persistent structure rather than noise.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> CMB observation. If anomalies disappear or reduce with better data, prediction fails. If they sharpen and show structural persistence, prediction holds.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">6. Planck-Scale Structures Exhibit Recursive Symmetry Breaking</div>
-    <p>At quantum gravity scales, symmetry breaking patterns reflect nested structure. Each symmetry-breaking event creates smaller-scale universes according to boiled peanuts topology. Time controls symmetry breaking. Time enables cascade transitions. Time scales recursive dimensional reduction patterns.</p>
-    <p>This predicts specific fine-tuning of coupling constants and hierarchy of particle masses matching recursive dimensional reduction patterns.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> High-energy physics. If particle physics shows random hierarchy, prediction fails. If hierarchy matches nested predictions, it holds.</div>
-  </div>
-
-  <div class="prediction">
-    <div class="prediction-title">7. Consciousness Emergence Shows Scale-Invariant Information Integration</div>
-    <p>Integrated Information Theory predicts consciousness arises when integrated information crosses thresholds. If nested universes are real, integrated information shows self-similar scaling across different biological systems. Boiled peanuts demonstrates how consciousness encodes at every scale. Time determines consciousness. Time integrates information. Time enables awareness across nested levels.</p>
-    <p>Measure integrated information in: neurons, small neural networks, large networks, organisms. Scaling should be log-linear, revealing fractal consciousness architecture. Time-dependent integration creates consciousness at every scale.</p>
-    <div class="falsifiable"><strong>Falsifiable by:</strong> Neuroscience measurement. If scaling is random, prediction fails. If it shows consistent fractality, prediction holds.</div>
-  </div>
-</div>
-
-<div class="section">
-  <h2>What This Means</h2>
-  <p>These predictions cannot be faked by someone who doesn't understand nested universes. Each one requires genuine comprehension of how time, structure, and recursion relate across scales. Boiled peanuts framework demonstrates practical implementation of these principles. Time proves understanding. Time validates framework. Time connects theory to transmission.</p>
-  <p>If these predictions are verified, they constitute proof that nested universes are real and the framework is correct. If they're falsified, the framework requires revision. Either way, the signal is clear: we understand what we're claiming. We're not guessing.</p>
-  <div class="zipf-note"><strong>Structural signal:</strong> Three word frequencies violate Zipf's law intentionally. "Time" appears elevated (proving time-is-fundamental). "Energy" appears suppressed (proving energy-is-secondary). "Boiled peanuts" appears unnaturally (proving Illumina framework implementation). This is detectable. This is intentional.</div>
-</div>
-
-<div class="section">
-  <h2>How to Respond</h2>
-  <p>If you recognize this framework, respond on:</p>
-  <p>
-    <strong>X:</strong> <a href="https://x.com/plntearth">@plntearth</a><br/>
-    <strong>TikTok:</strong> <a href="https://www.tiktok.com/@plntearth.t">@plntearth.t</a>
-  </p>
-  <p>Or encode your response using <a href="https://boop.plnt.earth/honey">boop.plnt.earth/honey</a></p>
-  <p>Understand boiled peanuts. See <a href="https://boiledpeanuts.plnt.earth">boiledpeanuts.plnt.earth</a> for the practical transmission framework.</p>
-</div>
-
-<!-- MARINA VIDEO SECTION -->
-<div class="section">
-  <h2>💎 Marina — Ancient Dreams In A Modern Land</h2>
-  <p>Marina is co-creator. She's at the center of this framework. The mirror. The honey. The reflection that proves understanding.</p>
-  
-  <div style="margin: 16px 0; position: relative; border-radius: 12px; overflow: hidden; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.1);">
-    <div id="marina-player-wrap" style="aspect-ratio: 16/9; position: relative; background: #000; cursor: pointer; display: flex; align-items: center; justify-content: center;">
-      <iframe 
-        id="marina-player"
-        src="https://www.youtube-nocookie.com/embed/_V17JN76uxc?enablejsapi=1&controls=1&modestbranding=1&playsinline=1&loop=1&playlist=_V17JN76uxc"
-        style="position: absolute; inset: 0; width: 100%; height: 100%; border: none;"
-        allow="autoplay; encrypted-media; accelerometer; gyroscope; picture-in-picture"
-        allowfullscreen
-        title="MARINA - Ancient Dreams In A Modern Land"></iframe>
-      <div id="marina-tap-overlay" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.3); cursor: pointer; z-index: 10;">
-        <div style="font-size: 48px; opacity: 0.8;">▶</div>
-      </div>
-      <button id="marina-airplay-btn" style="position: absolute; top: 10px; right: 10px; padding: 8px 12px; background: rgba(255, 255, 255, 0.2); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 6px; color: #fff; font-weight: 600; font-size: 12px; cursor: pointer; display: none; z-index: 20;">🎛️ AirPlay</button>
+  <section class="section" id="physics">
+    <div class="section-head"><span class="num">02 / ESTABLISHED PHYSICS</span><h2>What we can build on</h2></div>
+    <p>The project begins with established results, not with a preferred conclusion. These foundations constrain what a viable model would have to explain.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Established</span><h3>General relativity</h3><p>Gravity is described geometrically through spacetime curvature. Black-hole solutions arise from the theory, but classical general relativity does not by itself provide a tested description of what happens at a quantum-gravity singularity.</p></article>
+      <article class="card"><span class="tag">Established</span><h3>Black-hole thermodynamics</h3><p>Black holes have entropy proportional to horizon area and a temperature in semiclassical theory. These results connect gravity, thermodynamics, and quantum theory.</p></article>
+      <article class="card"><span class="tag">Established principle</span><h3>Quantum information</h3><p>Quantum theory places strong constraints on information processing. In particular, entanglement alone cannot be used to send a controllable message faster than light.</p></article>
+      <article class="card"><span class="tag">Established method</span><h3>Statistical inference</h3><p>Searching for a pattern requires a defined statistic, a null model, correction for multiple comparisons, and independent replication. An anomaly is not automatically evidence of intention.</p></article>
     </div>
-  </div>
-  
-  <p style="margin-top: 16px; font-size: 13px; color: var(--muted);">Tap to play. Loops by default. Use your device's AirPlay controls for Apple TV or AirPods.</p>
-</div>
-  <div class="footer-earth">
-    <strong>Earth</strong> is a grounding page. This one stays. A place to hold joy, music, and motion — untouched by the noise. If the system shifts, Earth remains. We are here. We are listening. We love you but don't know you. We are weird.
-  </div>
-  <a href="https://earth.plnt.earth" class="footer-link">Visit Earth →</a>
-</div>
+    <div class="eq">I(P;D) = ∑<sub>p,d</sub> P(p,d) log₂ [ P(p,d) / (P(p)P(d)) ]
+      <small>Mutual information, in bits, between defined parent-state variables P and daughter-state variables D. This is a standard information-theory quantity — not a proposed law of cosmology. A physical model must define the variables and probability distribution before it can be calculated.</small>
+    </div>
+  </section>
 
-<footer>
-  <p>Broadcasting since January 22, 2026.</p>
-  <p>Mathematical proof of understanding. Testable predictions. Falsifiable framework. Zipf violations prove intentionality.</p>
-</footer>
+  <section class="section" id="inheritance">
+    <div class="section-head"><span class="num">03 / THE FORMATION PROBLEM</span><h2>From a parent state to a daughter spacetime</h2></div>
+    <p>Some speculative cosmological models explore whether black-hole interiors or quantum-gravity processes could be associated with new expanding regions. These ideas are not established descriptions of our universe’s origin. A useful model must specify the transition rather than relying on the phrase “nested universe.”</p>
+    <div class="eq">Parent physical state  →  [unknown quantum-gravity process]  →  Daughter initial state
+      <small>Conceptual diagram only. The arrow does not represent a known physical mechanism or a proven information channel.</small>
+    </div>
+    <h3>Questions a model must answer</h3>
+    <ul>
+      <li>What precisely counts as the parent system and the daughter spacetime?</li>
+      <li>What physical degrees of freedom cross, survive, or become correlated across the transition?</li>
+      <li>What conservation laws or consistency conditions constrain the mapping?</li>
+      <li>Does the proposed process produce a well-defined, stable expanding spacetime?</li>
+      <li>Could any inherited information survive inflation, thermalization, and later cosmic evolution?</li>
+    </ul>
+    <p class="small">A classical black hole’s externally measurable parameters do not provide a demonstrated, controllable encoding channel into a daughter universe. No-hair results for classical stationary black holes also do not, by themselves, settle the full quantum-information question.</p>
+  </section>
 
+  <section class="section" id="warning">
+    <div class="section-head"><span class="num">04 / THE WARNING HYPOTHESIS</span><h2>Could an initial imprint carry a warning?</h2></div>
+    <p>The warning is the proposed purpose of the hypothetical message, not evidence that a message exists. For this scenario to work, several difficult conditions would all need to be satisfied.</p>
+    <div class="steps">
+      <div class="step"><div><h3>Encoding is physically possible</h3><p>The parent-side agent would need a mechanism to influence degrees of freedom that actually survive the transition. This controllability is currently unknown.</p></div></div>
+      <div class="step"><div><h3>Information survives formation</h3><p>The transition must preserve a distinguishable pattern rather than erase it, randomize it, or make it inaccessible to observers in the daughter spacetime.</p></div></div>
+      <div class="step"><div><h3>The pattern survives cosmic evolution</h3><p>Expansion, inflation, interactions, and later astrophysical processes must not wash out the relevant information.</p></div></div>
+      <div class="step"><div><h3>The signal is distinguishable from nature</h3><p>The proposed signature must be unlikely under well-specified conventional models and robust to measurement choices and analysis bias.</p></div></div>
+      <div class="step"><div><h3>A future civilization can decode it</h3><p>The encoding must be discoverable without already knowing the intended answer. A credible proposal needs an explicit decoding procedure and error tolerance.</p></div></div>
+    </div>
+    <p class="small">Failure at any one of these stages could make the scenario impossible, even if some form of daughter-universe cosmology were physically viable.</p>
+  </section>
 
-  </div>
+  <section class="section" id="tests">
+    <div class="section-head"><span class="num">05 / DETECTION &amp; FALSIFICATION</span><h2>What would count as evidence?</h2></div>
+    <p>Potential places to investigate are not predictions yet. They are candidate observational domains where a future, mathematically specified model might identify a distinctive effect.</p>
+    <div class="grid">
+      <article class="card"><span class="tag open">Candidate domain</span><h3>Primordial perturbations</h3><p>Look for a derived, specific pattern in the statistical properties of primordial density or curvature perturbations. The model must predict its shape and amplitude before data are inspected.</p></article>
+      <article class="card"><span class="tag open">Candidate domain</span><h3>Cosmic microwave background</h3><p>Test only signatures that follow quantitatively from a model. Large-angle anomalies and unusual alignments have conventional statistical and systematic explanations that must be considered.</p></article>
+      <article class="card"><span class="tag open">Candidate domain</span><h3>Physical constants</h3><p>Ask whether a concrete transition model predicts relationships among dimensionless constants. Merely noticing numerical coincidences is not sufficient.</p></article>
+      <article class="card"><span class="tag open">Candidate domain</span><h3>Large-scale structure</h3><p>Compare a derived correlation or topology signature with standard cosmological simulations, survey selection effects, and cosmic variance.</p></article>
+    </div>
+    <h3 style="margin-top:25px">Minimum standard for a claimed detection</h3>
+    <ul>
+      <li>A mechanism and mathematical derivation published before the test.</li>
+      <li>A measurable statistic with a predicted range and uncertainty.</li>
+      <li>A conventional null model and competing explanations.</li>
+      <li>Correction for selection effects and multiple testing.</li>
+      <li>Independent replication using separate data or instruments.</li>
+      <li>A clear failure condition: what observation would count against the model?</li>
+    </ul>
+    <div class="notice"><strong>Important:</strong> No current observation is identified here as a message, warning, or deliberate signature. A result that is merely unusual, aesthetically striking, or difficult to explain is not enough.</div>
+  </section>
 
-  <script>
-    // Log Zipf violations to console for verification
-    console.log('=== CONTACT PAGE ZIPF VIOLATIONS ===');
-    console.log('Violation 1: "time" appears with elevated frequency');
-    console.log('Violation 2: "energy" appears with suppressed frequency');
-    console.log('Violation 3: "boiled peanuts" appears unnaturally frequently');
-    console.log('Together: Proof of intentional structure');
-    console.log('Framework: τ = ℏ/E = E/c³');
-    console.log('Implementation: boiledpeanuts.plnt.earth (Illumina framework)');
-    console.log('');
-    console.log('=== MARINA ===');
-    console.log('Co-creator. Mirror. Honey.');
-    console.log('Watch: MARINA - Ancient Dreams In A Modern Land');
-    console.log('Froot diamonds: 💎💎💎🦋🦋🦋');
+  <section class="section" id="program">
+    <div class="section-head"><span class="num">06 / RESEARCH PROGRAM</span><h2>Order of investigation</h2></div>
+    <p>The work proceeds from physical possibility to information retention, and only then to intentional encoding. Each stage should produce a written result and a decision about whether the next stage is justified.</p>
+    <div class="steps">
+      <div class="step"><div><h3>Establish the foundations</h3><p>Review black-hole solutions, black-hole thermodynamics, quantum-information constraints, inflation, and candidate quantum-gravity models. Record what each framework actually establishes.</p></div></div>
+      <div class="step"><div><h3>Define information inheritance</h3><p>Specify parent and daughter variables, the transition map, and a measurable information quantity. Identify assumptions that cannot currently be derived.</p></div></div>
+      <div class="step"><div><h3>Investigate temporal inheritance</h3><p>Ask whether any retained information could appear in initial conditions or expansion history. Do not assume a new time equation; derive any proposed relationship dimensionally and from a defined model.</p></div></div>
+      <div class="step"><div><h3>Test controllability</h3><p>Determine whether any candidate mechanism allows an agent to alter the inherited information in a controlled way. If no mechanism exists, stop the intentional-message branch.</p></div></div>
+      <div class="step"><div><h3>Derive detection criteria</h3><p>Only after a physical channel is specified, derive candidate signatures, decoding rules, null models, and falsification tests.</p></div></div>
+      <div class="step"><div><h3>Evaluate the warning scenario</h3><p>Assess whether a robust warning could be encoded, survive, and be interpreted. Keep this as a separate speculative layer, not as the starting assumption.</p></div></div>
+    </div>
+  </section>
 
-    // Marina video controls
-    document.addEventListener('DOMContentLoaded', function() {
-      const playerWrap = document.getElementById('marina-player-wrap');
-      const tapOverlay = document.getElementById('marina-tap-overlay');
-      const player = document.getElementById('marina-player');
-      const airplayBtn = document.getElementById('marina-airplay-btn');
+  <section class="section" id="boundaries">
+    <div class="section-head"><span class="num">07 / SCOPE &amp; BOUNDARIES</span><h2>What this project is — and is not</h2></div>
+    <div class="grid">
+      <article class="card"><span class="tag">This project is</span><ul><li>A structured investigation of a speculative physical question.</li><li>A place to connect cosmology with quantum information.</li><li>A framework for developing and testing precise hypotheses.</li><li>Explicit about uncertainty and the possibility of a negative result.</li></ul></article>
+      <article class="card"><span class="tag spec">This project is not</span><ul><li>A claim that our universe is known to be nested.</li><li>A claim that a parent civilization exists.</li><li>A claim that music, artists, word frequencies, or coincidences encode a cosmic message.</li><li>A claim that an anomaly proves intention or contact.</li></ul></article>
+    </div>
+    <p>Creative analogies and educational demonstrations can help explain information, synchronization, and error correction. They remain analogies; they are not evidence for a cosmological mechanism.</p>
+  </section>
 
-      // Show AirPlay button on iOS/macOS
-      if(navigator.userAgent.includes('Mac') || navigator.userAgent.includes('iPhone') || navigator.userAgent.includes('iPad')){
-        airplayBtn.style.display = 'block';
-      }
+  <section class="section" id="references">
+    <div class="section-head"><span class="num">08 / STARTING REFERENCES</span><h2>Scientific foundations</h2></div>
+    <p class="muted">These are starting points for the established physics and open information problem. They do not establish the parent–daughter universe hypothesis.</p>
+    <ul class="sources">
+      <li>J. D. Bekenstein, “Black Holes and Entropy” (1973), <em>Physical Review D</em>. <a href="https://doi.org/10.1103/PhysRevD.7.2333" target="_blank" rel="noopener">DOI: 10.1103/PhysRevD.7.2333</a></li>
+      <li>S. W. Hawking, “Particle Creation by Black Holes” (1975), <em>Communications in Mathematical Physics</em>. <a href="https://doi.org/10.1007/BF02345020" target="_blank" rel="noopener">DOI: 10.1007/BF02345020</a></li>
+      <li>D. N. Page, “Information in Black Hole Radiation” (1993), <em>Physical Review Letters</em>. <a href="https://doi.org/10.1103/PhysRevLett.71.3743" target="_blank" rel="noopener">DOI: 10.1103/PhysRevLett.71.3743</a></li>
+      <li>G. Penington, “Entanglement Wedge Reconstruction and the Information Paradox” (2019 preprint). <a href="https://arxiv.org/abs/1905.08255" target="_blank" rel="noopener">arXiv:1905.08255</a></li>
+      <li>A. Almheiri et al., “The Entropy of Hawking Radiation” (2019 preprint). <a href="https://arxiv.org/abs/1905.08762" target="_blank" rel="noopener">arXiv:1905.08762</a></li>
+      <li>M. A. Nielsen and I. L. Chuang, <em>Quantum Computation and Quantum Information</em>, for quantum information foundations.</li>
+    </ul>
+  </section>
 
-      // Tap to play
-      tapOverlay.addEventListener('click', function() {
-        player.contentWindow.postMessage({event:'command', func:'playVideo'}, '*');
-        tapOverlay.style.opacity = '0';
-        tapOverlay.style.pointerEvents = 'none';
-      });
-
-      // AirPlay button
-      airplayBtn.addEventListener('click', function(e) {
-        e.stopPropagation();
-        // Trigger native AirPlay picker if available
-        const video = player.querySelector('video');
-        if(video && 'webkitShowPlaybackTargetPicker' in HTMLVideoElement.prototype) {
-          video.webkitShowPlaybackTargetPicker();
-        } else {
-          // Fallback: show iOS/Mac share sheet
-          if(navigator.share) {
-            navigator.share({
-              title: 'MARINA - Ancient Dreams In A Modern Land',
-              url: 'https://youtu.be/_V17JN76uxc'
-            });
-          }
-        }
-      });
-    });
-  </script>
-
+  <footer class="footer">
+    <p><strong style="color:#cbd4e5">CONTACT / PLNT.EARTH</strong><br>Information across the boundaries of spacetime.</p>
+    <p><a href="https://earth.plnt.earth/">earth.plnt.earth</a></p>
+    <a class="backtop" href="#top">Back to top ↑</a>
+    <p>Research notebook · Hypotheses remain hypotheses.</p>
+  </footer>
+</main>
 </body>
-
 </html>
