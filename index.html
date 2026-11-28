@@ -24,10 +24,13 @@ a{color:#c4b5fd;text-decoration:none}
 a:hover{text-decoration:underline}
 button{font:inherit}
 .topbar{position:sticky;top:0;z-index:20;background:rgba(9,11,18,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.topinner{max-width:var(--max);margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-size:13px;font-weight:800;letter-spacing:.19em;color:var(--ink)}
-.nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
-.nav a{font-size:12px;color:var(--muted)}
+.topinner{max-width:var(--max);margin:auto;padding:13px 24px;display:grid;gap:11px}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:13px;font-weight:800;letter-spacing:.19em;color:var(--ink);white-space:nowrap}
+.project-nav,.section-nav{display:flex;gap:10px 19px;flex-wrap:wrap}
+.project-nav{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.project-nav a{font-size:12px;color:#c4b5fd;font-weight:650}
+.section-nav a{font-size:11px;color:var(--muted)}
 .wrap{max-width:var(--max);margin:auto;padding:68px 24px 90px}
 .eyebrow{color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
 h1{font-size:clamp(37px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 18px;max-width:850px}
@@ -69,8 +72,11 @@ li{padding:3px 0}
 .footer p{font-size:12px;color:var(--soft);margin:0}
 .backtop{font-size:12px}
 @media(max-width:700px){
- .topinner{align-items:flex-start;flex-direction:column;padding:11px 18px;gap:8px}
- .nav{justify-content:flex-start;gap:13px}
+ .topinner{padding:11px 18px;gap:9px}
+ .header-top{align-items:flex-start}
+ .project-nav,.section-nav{gap:9px 14px}
+ .project-nav a{font-size:11px}
+ .section-nav a{font-size:10px}
  .wrap{padding:48px 18px 70px}
  .grid{grid-template-columns:1fr}
  .section{margin:52px 0}
@@ -79,59 +85,143 @@ li{padding:3px 0}
 </style>
 </head>
 <body>
+
 <header class="topbar">
   <div class="topinner">
-    <a class="brand" href="#top" aria-label="CONTACT home">CONTACT <span style="color:var(--accent)">/</span> PLNT.EARTH</a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#question">Question</a><a href="#physics">Physics</a><a href="#inheritance">Inheritance</a>
-      <a href="#warning">Warning</a><a href="#tests">Tests</a><a href="#program">Research plan</a>
+    <div class="header-top">
+      <a class="brand" href="#top" aria-label="CONTACT home">CONTACT <span style="color:var(--accent)">/</span> PLNT.EARTH</a>
+    </div>
+
+    <nav class="project-nav" aria-label="PLNT.EARTH projects">
+      <a href="https://time.plnt.earth" title="Time research">time.plnt.earth</a>
+      <a href="https://fractals.plnt.earth" title="Fractal and scale architecture">fractals.plnt.earth</a>
+      <a href="https://darkenergy.plnt.earth" title="Dark energy project">darkenergy.plnt.earth</a>
+      <a href="https://mirrorhoney.plnt.earth" title="MirrorHoney poetry and creative project">mirrorhoney.plnt.earth</a>
+      <a href="https://froot.plnt.earth" title="Froot and Illumina cycles">froot.plnt.earth</a>
+      <a href="https://earth.plnt.earth" title="Earth home">earth.plnt.earth</a>
+    </nav>
+
+    <nav class="section-nav" aria-label="On this page">
+      <a href="#question">Question</a>
+      <a href="#physics">Physics</a>
+      <a href="#inheritance">Inheritance</a>
+      <a href="#warning">Warning</a>
+      <a href="#tests">Tests</a>
+      <a href="#program">Research plan</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap" id="top">
+
   <div class="eyebrow">A speculative research notebook · Version 1.0</div>
+
   <h1>Information across the <span>boundaries</span> of spacetime.</h1>
+
   <p class="lede">Could information from a larger physical system survive the formation of a new spacetime — and could a civilization inside that spacetime eventually recognize it?</p>
+
   <div class="hero-meta">
-    <span class="pill">Black-hole cosmology</span><span class="pill">Quantum information</span>
-    <span class="pill">Cosmological initial conditions</span><span class="pill">Detection &amp; falsification</span>
+    <span class="pill">Black-hole cosmology</span>
+    <span class="pill">Quantum information</span>
+    <span class="pill">Cosmological initial conditions</span>
+    <span class="pill">Detection &amp; falsification</span>
   </div>
 
-  <div class="notice"><strong>Epistemic boundary.</strong> A parent universe, a daughter universe, and deliberate information transfer between them are speculative ideas. There is currently no evidence that our universe formed this way, that a parent civilization exists, or that information can be deliberately encoded across such a transition. This page separates established physics from open problems and hypotheses. It does not present the hypothesis as a discovery.</div>
+  <div class="notice">
+    <strong>Epistemic boundary.</strong>
+    A parent universe, a daughter universe, and deliberate information transfer between them are speculative ideas. There is currently no evidence that our universe formed this way, that a parent civilization exists, or that information can be deliberately encoded across such a transition. This page separates established physics from open problems and hypotheses. It does not present the hypothesis as a discovery.
+  </div>
 
   <section class="section" id="question">
-    <div class="section-head"><span class="num">01 / THE QUESTION</span><h2>What would “contact” mean?</h2></div>
+    <div class="section-head">
+      <span class="num">01 / THE QUESTION</span>
+      <h2>What would “contact” mean?</h2>
+    </div>
+
     <p>Here, contact does not mean a radio transmission travelling through our observable universe. The question is more fundamental: if a new spacetime could emerge from a process in a larger physical system, might some information about that earlier system be inherited by the new one?</p>
+
     <div class="callout">The working idea is an <strong>initial imprint</strong>: information, if it survives at all, would be reflected in the daughter universe’s initial physical state rather than arriving later as an ordinary message.</div>
+
     <div class="grid">
-      <article class="card"><span class="tag open">Open question</span><h3>Can spacetime emerge?</h3><p>Some approaches to quantum gravity investigate whether spacetime geometry is emergent or connected to more fundamental quantum degrees of freedom. No complete, experimentally confirmed account is established.</p></article>
-      <article class="card"><span class="tag hyp">Hypothesis</span><h3>Can information be inherited?</h3><p>A hypothetical transition might preserve some correlations or constraints from its precursor state. The physical mechanism and the amount of retained information are unknown.</p></article>
-      <article class="card"><span class="tag spec">Speculation</span><h3>Could an imprint be intentional?</h3><p>A civilization in a parent system might, in principle, try to influence conditions before a transition. No known physics establishes that such control is possible.</p></article>
-      <article class="card"><span class="tag open">Research target</span><h3>Could it be recognized?</h3><p>A meaningful claim requires a measurable signature, a decoding rule, and a way to distinguish the result from ordinary physical processes and statistical coincidence.</p></article>
+      <article class="card">
+        <span class="tag open">Open question</span>
+        <h3>Can spacetime emerge?</h3>
+        <p>Some approaches to quantum gravity investigate whether spacetime geometry is emergent or connected to more fundamental quantum degrees of freedom. No complete, experimentally confirmed account is established.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag hyp">Hypothesis</span>
+        <h3>Can information be inherited?</h3>
+        <p>A hypothetical transition might preserve some correlations or constraints from its precursor state. The physical mechanism and the amount of retained information are unknown.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag spec">Speculation</span>
+        <h3>Could an imprint be intentional?</h3>
+        <p>A civilization in a parent system might, in principle, try to influence conditions before a transition. No known physics establishes that such control is possible.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag open">Research target</span>
+        <h3>Could it be recognized?</h3>
+        <p>A meaningful claim requires a measurable signature, a decoding rule, and a way to distinguish the result from ordinary physical processes and statistical coincidence.</p>
+      </article>
     </div>
   </section>
 
   <section class="section" id="physics">
-    <div class="section-head"><span class="num">02 / ESTABLISHED PHYSICS</span><h2>What we can build on</h2></div>
-    <p>The project begins with established results, not with a preferred conclusion. These foundations constrain what a viable model would have to explain.</p>
-    <div class="grid">
-      <article class="card"><span class="tag">Established</span><h3>General relativity</h3><p>Gravity is described geometrically through spacetime curvature. Black-hole solutions arise from the theory, but classical general relativity does not by itself provide a tested description of what happens at a quantum-gravity singularity.</p></article>
-      <article class="card"><span class="tag">Established</span><h3>Black-hole thermodynamics</h3><p>Black holes have entropy proportional to horizon area and a temperature in semiclassical theory. These results connect gravity, thermodynamics, and quantum theory.</p></article>
-      <article class="card"><span class="tag">Established principle</span><h3>Quantum information</h3><p>Quantum theory places strong constraints on information processing. In particular, entanglement alone cannot be used to send a controllable message faster than light.</p></article>
-      <article class="card"><span class="tag">Established method</span><h3>Statistical inference</h3><p>Searching for a pattern requires a defined statistic, a null model, correction for multiple comparisons, and independent replication. An anomaly is not automatically evidence of intention.</p></article>
+    <div class="section-head">
+      <span class="num">02 / ESTABLISHED PHYSICS</span>
+      <h2>What we can build on</h2>
     </div>
-    <div class="eq">I(P;D) = ∑<sub>p,d</sub> P(p,d) log₂ [ P(p,d) / (P(p)P(d)) ]
+
+    <p>The project begins with established results, not with a preferred conclusion. These foundations constrain what a viable model would have to explain.</p>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Established</span>
+        <h3>General relativity</h3>
+        <p>Gravity is described geometrically through spacetime curvature. Black-hole solutions arise from the theory, but classical general relativity does not by itself provide a tested description of what happens at a quantum-gravity singularity.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Established</span>
+        <h3>Black-hole thermodynamics</h3>
+        <p>Black holes have entropy proportional to horizon area and a temperature in semiclassical theory. These results connect gravity, thermodynamics, and quantum theory.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Established principle</span>
+        <h3>Quantum information</h3>
+        <p>Quantum theory places strong constraints on information processing. In particular, entanglement alone cannot be used to send a controllable message faster than light.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Established method</span>
+        <h3>Statistical inference</h3>
+        <p>Searching for a pattern requires a defined statistic, a null model, correction for multiple comparisons, and independent replication. An anomaly is not automatically evidence of intention.</p>
+      </article>
+    </div>
+
+    <div class="eq">
+      I(P;D) = ∑<sub>p,d</sub> P(p,d) log₂ [ P(p,d) / (P(p)P(d)) ]
       <small>Mutual information, in bits, between defined parent-state variables P and daughter-state variables D. This is a standard information-theory quantity — not a proposed law of cosmology. A physical model must define the variables and probability distribution before it can be calculated.</small>
     </div>
   </section>
 
   <section class="section" id="inheritance">
-    <div class="section-head"><span class="num">03 / THE FORMATION PROBLEM</span><h2>From a parent state to a daughter spacetime</h2></div>
+    <div class="section-head">
+      <span class="num">03 / THE FORMATION PROBLEM</span>
+      <h2>From a parent state to a daughter spacetime</h2>
+    </div>
+
     <p>Some speculative cosmological models explore whether black-hole interiors or quantum-gravity processes could be associated with new expanding regions. These ideas are not established descriptions of our universe’s origin. A useful model must specify the transition rather than relying on the phrase “nested universe.”</p>
-    <div class="eq">Parent physical state  →  [unknown quantum-gravity process]  →  Daughter initial state
+
+    <div class="eq">
+      Parent physical state → [unknown quantum-gravity process] → Daughter initial state
       <small>Conceptual diagram only. The arrow does not represent a known physical mechanism or a proven information channel.</small>
     </div>
+
     <h3>Questions a model must answer</h3>
     <ul>
       <li>What precisely counts as the parent system and the daughter spacetime?</li>
@@ -140,31 +230,92 @@ li{padding:3px 0}
       <li>Does the proposed process produce a well-defined, stable expanding spacetime?</li>
       <li>Could any inherited information survive inflation, thermalization, and later cosmic evolution?</li>
     </ul>
+
     <p class="small">A classical black hole’s externally measurable parameters do not provide a demonstrated, controllable encoding channel into a daughter universe. No-hair results for classical stationary black holes also do not, by themselves, settle the full quantum-information question.</p>
   </section>
 
   <section class="section" id="warning">
-    <div class="section-head"><span class="num">04 / THE WARNING HYPOTHESIS</span><h2>Could an initial imprint carry a warning?</h2></div>
-    <p>The warning is the proposed purpose of the hypothetical message, not evidence that a message exists. For this scenario to work, several difficult conditions would all need to be satisfied.</p>
-    <div class="steps">
-      <div class="step"><div><h3>Encoding is physically possible</h3><p>The parent-side agent would need a mechanism to influence degrees of freedom that actually survive the transition. This controllability is currently unknown.</p></div></div>
-      <div class="step"><div><h3>Information survives formation</h3><p>The transition must preserve a distinguishable pattern rather than erase it, randomize it, or make it inaccessible to observers in the daughter spacetime.</p></div></div>
-      <div class="step"><div><h3>The pattern survives cosmic evolution</h3><p>Expansion, inflation, interactions, and later astrophysical processes must not wash out the relevant information.</p></div></div>
-      <div class="step"><div><h3>The signal is distinguishable from nature</h3><p>The proposed signature must be unlikely under well-specified conventional models and robust to measurement choices and analysis bias.</p></div></div>
-      <div class="step"><div><h3>A future civilization can decode it</h3><p>The encoding must be discoverable without already knowing the intended answer. A credible proposal needs an explicit decoding procedure and error tolerance.</p></div></div>
+    <div class="section-head">
+      <span class="num">04 / THE WARNING HYPOTHESIS</span>
+      <h2>Could an initial imprint carry a warning?</h2>
     </div>
+
+    <p>The warning is the proposed purpose of the hypothetical message, not evidence that a message exists. For this scenario to work, several difficult conditions would all need to be satisfied.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>Encoding is physically possible</h3>
+          <p>The parent-side agent would need a mechanism to influence degrees of freedom that actually survive the transition. This controllability is currently unknown.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Information survives formation</h3>
+          <p>The transition must preserve a distinguishable pattern rather than erase it, randomize it, or make it inaccessible to observers in the daughter spacetime.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>The pattern survives cosmic evolution</h3>
+          <p>Expansion, inflation, interactions, and later astrophysical processes must not wash out the relevant information.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>The signal is distinguishable from nature</h3>
+          <p>The proposed signature must be unlikely under well-specified conventional models and robust to measurement choices and analysis bias.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>A future civilization can decode it</h3>
+          <p>The encoding must be discoverable without already knowing the intended answer. A credible proposal needs an explicit decoding procedure and error tolerance.</p>
+        </div>
+      </div>
+    </div>
+
     <p class="small">Failure at any one of these stages could make the scenario impossible, even if some form of daughter-universe cosmology were physically viable.</p>
   </section>
 
   <section class="section" id="tests">
-    <div class="section-head"><span class="num">05 / DETECTION &amp; FALSIFICATION</span><h2>What would count as evidence?</h2></div>
-    <p>Potential places to investigate are not predictions yet. They are candidate observational domains where a future, mathematically specified model might identify a distinctive effect.</p>
-    <div class="grid">
-      <article class="card"><span class="tag open">Candidate domain</span><h3>Primordial perturbations</h3><p>Look for a derived, specific pattern in the statistical properties of primordial density or curvature perturbations. The model must predict its shape and amplitude before data are inspected.</p></article>
-      <article class="card"><span class="tag open">Candidate domain</span><h3>Cosmic microwave background</h3><p>Test only signatures that follow quantitatively from a model. Large-angle anomalies and unusual alignments have conventional statistical and systematic explanations that must be considered.</p></article>
-      <article class="card"><span class="tag open">Candidate domain</span><h3>Physical constants</h3><p>Ask whether a concrete transition model predicts relationships among dimensionless constants. Merely noticing numerical coincidences is not sufficient.</p></article>
-      <article class="card"><span class="tag open">Candidate domain</span><h3>Large-scale structure</h3><p>Compare a derived correlation or topology signature with standard cosmological simulations, survey selection effects, and cosmic variance.</p></article>
+    <div class="section-head">
+      <span class="num">05 / DETECTION &amp; FALSIFICATION</span>
+      <h2>What would count as evidence?</h2>
     </div>
+
+    <p>Potential places to investigate are not predictions yet. They are candidate observational domains where a future, mathematically specified model might identify a distinctive effect.</p>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag open">Candidate domain</span>
+        <h3>Primordial perturbations</h3>
+        <p>Look for a derived, specific pattern in the statistical properties of primordial density or curvature perturbations. The model must predict its shape and amplitude before data are inspected.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag open">Candidate domain</span>
+        <h3>Cosmic microwave background</h3>
+        <p>Test only signatures that follow quantitatively from a model. Large-angle anomalies and unusual alignments have conventional statistical and systematic explanations that must be considered.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag open">Candidate domain</span>
+        <h3>Physical constants</h3>
+        <p>Ask whether a concrete transition model predicts relationships among dimensionless constants. Merely noticing numerical coincidences is not sufficient.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag open">Candidate domain</span>
+        <h3>Large-scale structure</h3>
+        <p>Compare a derived correlation or topology signature with standard cosmological simulations, survey selection effects, and cosmic variance.</p>
+      </article>
+    </div>
+
     <h3 style="margin-top:25px">Minimum standard for a claimed detection</h3>
     <ul>
       <li>A mechanism and mathematical derivation published before the test.</li>
@@ -174,34 +325,104 @@ li{padding:3px 0}
       <li>Independent replication using separate data or instruments.</li>
       <li>A clear failure condition: what observation would count against the model?</li>
     </ul>
-    <div class="notice"><strong>Important:</strong> No current observation is identified here as a message, warning, or deliberate signature. A result that is merely unusual, aesthetically striking, or difficult to explain is not enough.</div>
+
+    <div class="notice">
+      <strong>Important:</strong> No current observation is identified here as a message, warning, or deliberate signature. A result that is merely unusual, aesthetically striking, or difficult to explain is not enough.
+    </div>
   </section>
 
   <section class="section" id="program">
-    <div class="section-head"><span class="num">06 / RESEARCH PROGRAM</span><h2>Order of investigation</h2></div>
+    <div class="section-head">
+      <span class="num">06 / RESEARCH PROGRAM</span>
+      <h2>Order of investigation</h2>
+    </div>
+
     <p>The work proceeds from physical possibility to information retention, and only then to intentional encoding. Each stage should produce a written result and a decision about whether the next stage is justified.</p>
+
     <div class="steps">
-      <div class="step"><div><h3>Establish the foundations</h3><p>Review black-hole solutions, black-hole thermodynamics, quantum-information constraints, inflation, and candidate quantum-gravity models. Record what each framework actually establishes.</p></div></div>
-      <div class="step"><div><h3>Define information inheritance</h3><p>Specify parent and daughter variables, the transition map, and a measurable information quantity. Identify assumptions that cannot currently be derived.</p></div></div>
-      <div class="step"><div><h3>Investigate temporal inheritance</h3><p>Ask whether any retained information could appear in initial conditions or expansion history. Do not assume a new time equation; derive any proposed relationship dimensionally and from a defined model.</p></div></div>
-      <div class="step"><div><h3>Test controllability</h3><p>Determine whether any candidate mechanism allows an agent to alter the inherited information in a controlled way. If no mechanism exists, stop the intentional-message branch.</p></div></div>
-      <div class="step"><div><h3>Derive detection criteria</h3><p>Only after a physical channel is specified, derive candidate signatures, decoding rules, null models, and falsification tests.</p></div></div>
-      <div class="step"><div><h3>Evaluate the warning scenario</h3><p>Assess whether a robust warning could be encoded, survive, and be interpreted. Keep this as a separate speculative layer, not as the starting assumption.</p></div></div>
+      <div class="step">
+        <div>
+          <h3>Establish the foundations</h3>
+          <p>Review black-hole solutions, black-hole thermodynamics, quantum-information constraints, inflation, and candidate quantum-gravity models. Record what each framework actually establishes.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Define information inheritance</h3>
+          <p>Specify parent and daughter variables, the transition map, and a measurable information quantity. Identify assumptions that cannot currently be derived.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Investigate temporal inheritance</h3>
+          <p>Ask whether any retained information could appear in initial conditions or expansion history. Do not assume a new time equation; derive any proposed relationship dimensionally and from a defined model.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Test controllability</h3>
+          <p>Determine whether any candidate mechanism allows an agent to alter the inherited information in a controlled way. If no mechanism exists, stop the intentional-message branch.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Derive detection criteria</h3>
+          <p>Only after a physical channel is specified, derive candidate signatures, decoding rules, null models, and falsification tests.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3>Evaluate the warning scenario</h3>
+          <p>Assess whether a robust warning could be encoded, survive, and be interpreted. Keep this as a separate speculative layer, not as the starting assumption.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="boundaries">
-    <div class="section-head"><span class="num">07 / SCOPE &amp; BOUNDARIES</span><h2>What this project is — and is not</h2></div>
-    <div class="grid">
-      <article class="card"><span class="tag">This project is</span><ul><li>A structured investigation of a speculative physical question.</li><li>A place to connect cosmology with quantum information.</li><li>A framework for developing and testing precise hypotheses.</li><li>Explicit about uncertainty and the possibility of a negative result.</li></ul></article>
-      <article class="card"><span class="tag spec">This project is not</span><ul><li>A claim that our universe is known to be nested.</li><li>A claim that a parent civilization exists.</li><li>A claim that music, artists, word frequencies, or coincidences encode a cosmic message.</li><li>A claim that an anomaly proves intention or contact.</li></ul></article>
+    <div class="section-head">
+      <span class="num">07 / SCOPE &amp; BOUNDARIES</span>
+      <h2>What this project is — and is not</h2>
     </div>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag">This project is</span>
+        <ul>
+          <li>A structured investigation of a speculative physical question.</li>
+          <li>A place to connect cosmology with quantum information.</li>
+          <li>A framework for developing and testing precise hypotheses.</li>
+          <li>Explicit about uncertainty and the possibility of a negative result.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="tag spec">This project is not</span>
+        <ul>
+          <li>A claim that our universe is known to be nested.</li>
+          <li>A claim that a parent civilization exists.</li>
+          <li>A claim that music, artists, word frequencies, or coincidences encode a cosmic message.</li>
+          <li>A claim that an anomaly proves intention or contact.</li>
+        </ul>
+      </article>
+    </div>
+
     <p>Creative analogies and educational demonstrations can help explain information, synchronization, and error correction. They remain analogies; they are not evidence for a cosmological mechanism.</p>
   </section>
 
   <section class="section" id="references">
-    <div class="section-head"><span class="num">08 / STARTING REFERENCES</span><h2>Scientific foundations</h2></div>
+    <div class="section-head">
+      <span class="num">08 / STARTING REFERENCES</span>
+      <h2>Scientific foundations</h2>
+    </div>
+
     <p class="muted">These are starting points for the established physics and open information problem. They do not establish the parent–daughter universe hypothesis.</p>
+
     <ul class="sources">
       <li>J. D. Bekenstein, “Black Holes and Entropy” (1973), <em>Physical Review D</em>. <a href="https://doi.org/10.1103/PhysRevD.7.2333" target="_blank" rel="noopener">DOI: 10.1103/PhysRevD.7.2333</a></li>
       <li>S. W. Hawking, “Particle Creation by Black Holes” (1975), <em>Communications in Mathematical Physics</em>. <a href="https://doi.org/10.1007/BF02345020" target="_blank" rel="noopener">DOI: 10.1007/BF02345020</a></li>
@@ -218,6 +439,7 @@ li{padding:3px 0}
     <a class="backtop" href="#top">Back to top ↑</a>
     <p>Research notebook · Hypotheses remain hypotheses.</p>
   </footer>
+
 </main>
 </body>
 </html>
